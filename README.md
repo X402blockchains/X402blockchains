@@ -11,7 +11,7 @@
 
 We’re building **X402blockchains** to help people discover paid APIs and AI agents, explore payment activity, and understand the facilitators connecting the ecosystem.
 
-**Base · Solana · BNB Chain** &nbsp; / &nbsp; XRP planned
+**Base · Solana · BNB Chain · Arc** &nbsp; / &nbsp; XRP planned
 
 | Explore | Build | Get listed |
 | :--- | :--- | :--- |
@@ -26,6 +26,10 @@ We’re building **X402blockchains** to help people discover paid APIs and AI ag
 - **Community participation** — listing proposals, corrections and contributions through GitHub.
 
 Our indexers are growing. Historical coverage is partial, and provider aggregates are kept separate from individually indexed receipts. [See data coverage →](https://x402blockchains.com/#coverage)
+
+### Arc x402 Explorer is live
+
+[Explore Arc projects and payments](https://x402blockchains.com/arc/) · [Apply to list an Arc project, API or facilitator](https://github.com/X402blockchains/arc-x402-registry/issues/new/choose)
 
 ### Join the project
 
