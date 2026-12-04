@@ -7,6 +7,14 @@
   <a href="https://x.com/x402blockchains"><strong>Follow on X</strong></a>
 </p>
 
+### Apply for a listing
+
+[Project, agent, app or API application](https://github.com/X402blockchains/x402-registry/issues/new?template=project.yml) · [Facilitator application](https://github.com/X402blockchains/x402-registry/issues/new?template=facilitator.yml)
+
+[Arc applications](https://github.com/X402blockchains/arc-x402-registry/issues/new/choose) · [Solana applications](https://github.com/X402blockchains/x402-solana-registry/issues/new/choose) · [Having trouble applying?](https://github.com/X402blockchains/x402-registry/issues/new?template=application-help.yml)
+
+Sign in to GitHub, complete the form and select Submit new issue. No fork or pull request is required. Already applied? Reply on your existing issue or pull request.
+
 ### One place to explore x402.
 
 We’re building **X402blockchains** to help people discover paid APIs and AI agents, explore payment activity, and understand the facilitators connecting the ecosystem.
